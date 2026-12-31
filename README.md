@@ -14,4 +14,4 @@ Hands-on RTL design and self-checking verification progression using Verilog-200
 ```powershell
 iverilog -g2005 -o sim.vvp <design>.v <tb>.v
 vvp sim.vvp
-| # | Project | Status | Files | Top Module |
+
