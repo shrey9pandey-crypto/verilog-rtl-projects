@@ -8,7 +8,7 @@ Hands-on RTL design and self-checking verification progression using Verilog-200
 | 2 | 8-bit ALU | Done | `02_alu_8bit.v/` | `alu_8bit` |
 | 3 | 4-bit Binary Counter | done| `03_counter_4bit/` | `counter_4bit` |
 | 4 | Traffic Light Controller (FSM) | done| `04_traffic_light_fsm/` | `traffic_light_fsm` |
-| 5 | UART Transmitter (Tx) | Planned | `05_uart_tx/` | `uart_tx` |
+| 5 | UART Transmitter (Tx) | done| `05_uart_tx/` | `uart_tx` |
 
 ## Common Simulation Flow (PowerShell)
 ```powershell
